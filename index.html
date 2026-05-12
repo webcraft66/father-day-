@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Father’s Day 💙</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background animations -->
+  <div class="bg-ornaments" aria-hidden="true">
+    <div class="hearts-layer" id="heartsLayer"></div>
+    <div class="confetti-burst" id="confettiBurst"></div>
+    <div class="sparkles" id="sparkles"></div>
+    <div class="grain"></div>
+  </div>
+
+  <header class="container py-4">
+    <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2">
+      <div class="brand">
+        <span class="brand-mark">❖</span>
+        <span class="brand-text">Father’s Day Surprise</span>
+      </div>
+      <div class="d-flex gap-2 align-items-center">
+        <button class="btn btn-outline-primary btn-sm rounded-pill" id="replayBtn" type="button">
+          Replay ✨
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container pb-5">
+    <!-- Hero -->
+    <section class="hero text-center">
+      <p class="kicker mb-2">
+        <span class="spark">✨</span> For the strongest love in my life
+        <span class="spark">✨</span>
+      </p>
+
+      <h1 class="display-title">
+        <span class="script">Happy</span>
+        <span class="amp">Father’s</span>
+        <span class="script">Day</span>
+        <span class="heart">💙</span>
+      </h1>
+
+      <p class="sub-title mt-2 mb-4">
+        Click the envelope for a story + sayri that I saved for you.
+      </p>
+
+      <div class="row g-4 justify-content-center align-items-stretch">
+        <div class="col-12 col-lg-5 d-flex">
+          <!-- Envelope letter -->
+          <div class="card-letter w-100">
+            <div class="envelope-shell" id="envelopeShell" role="button" tabindex="0" aria-label="Open letter">
+              <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                  <div class="letter">
+                    <div class="letter-header">
+                      <span class="label">To</span>
+                      <span class="name" id="fatherName">Papa</span>
+                    </div>
+
+                    <div class="letter-content" id="letterContent">
+                      <div class="typewriter" aria-live="polite" aria-atomic="true">
+                        <span id="typewriterText"></span>
+                        <span class="cursor" aria-hidden="true">|</span>
+                      </div>
+
+                      <div class="reveal-pill" id="revealPill">Tap again to continue…</div>
+                    </div>
+
+                    <div class="letter-signature">
+                      <div class="sig-line"></div>
+                      <div class="sig">
+                        <span class="sig-title">With love,</span>
+                        <span class="sig-name" id="senderName">Your kid</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="envelope-label">
+                <span class="hand">👇</span> Click to open
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-7 d-flex">
+          <!-- Story reveal -->
+          <div class="story-panel w-100">
+            <div class="story-top">
+              <div class="badge-soft">Story Mode</div>
+              <h2 class="story-title">A little surprise, a lot of truth 💙</h2>
+              <p class="story-sub">
+                This page reveals in steps—so it feels emotional and unexpected.
+              </p>
+            </div>
+
+            <div class="steps" id="steps">
+              <div class="step" data-step="1">
+                <div class="step-dot"></div>
+                <div>
+                  <div class="step-title">Sayri hits first</div>
+                  <div class="step-desc">Soft words, strong feelings.</div>
+                </div>
+              </div>
+
+              <div class="step" data-step="2">
+                <div class="step-dot"></div>
+                <div>
+                  <div class="step-title">Then the story</div>
+                  <div class="step-desc">Moments only we understand.</div>
+                </div>
+              </div>
+
+              <div class="step" data-step="3">
+                <div class="step-dot"></div>
+                <div>
+                  <div class="step-title">Finally, gratitude</div>
+                  <div class="step-desc">You are my shield & my hope.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-block" id="videoBlock">
+              <div class="video-badge">
+                🎥 Watch the “cute moment” video
+              </div>
+
+              <div class="video-frame" aria-label="Father day video">
+                <div class="video-glow" aria-hidden="true"></div>
+<video id="fathersVideo" class="video-player" controls playsinline preload="metadata">
+                  <!-- Replace with your Canva video file -->
+                  <!-- Put your file in this folder: fathers-day-site/ -->
+                  <source src="happy father day.mp4" type="video/mp4" />
+                  <!-- Optional webm: rename to `happy father day.webm` if you have it -->
+                  <source src="happy father day.webm" type="video/webm" />
+                  Your browser does not support video.
+                </video>
+                <div class="floating-hearts" aria-hidden="true"></div>
+              </div>
+
+              <div class="video-hint">
+                If autoplay doesn’t work, press <b>Play</b> on the video.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wishes -->
+    <section class="wishes-section mt-5">
+      <h2 class="section-title">More Wishes 💙</h2>
+      <div class="wishes-grid">
+        <div class="wish-card">
+          <div class="wish-icon">🛡️</div>
+          <p class="wish-quote">You’re my protection—quietly strong, always there.</p>
+        </div>
+        <div class="wish-card">
+          <div class="wish-icon">🤍</div>
+          <p class="wish-quote">Your love teaches me how to be better every day.</p>
+        </div>
+        <div class="wish-card">
+          <div class="wish-icon">🌙</div>
+          <p class="wish-quote">Even when the world is loud, you’re my calm.</p>
+        </div>
+        <div class="wish-card">
+          <div class="wish-icon">✨</div>
+          <p class="wish-quote">Happy Father’s Day, Papa. You deserve all the happiness.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Confetti trigger -->
+    <div class="toast-area">
+      <div class="surprise-toast" id="surpriseToast" role="status" aria-live="polite">
+        💙 Surprise unlocked! Confetti time!
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4">
+    <div class="container text-center small text-muted">
+      Made with love •
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+
+<!-- Place this video file in the same folder: fathers-day-site/ -->
+<!-- Examples: dad-video.mp4 or dad-video.webm -->
+</body>
+</html>
+
